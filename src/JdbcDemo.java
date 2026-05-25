@@ -23,7 +23,7 @@ public class JdbcDemo {
            String selectSql = "select * from students";
            ResultSet rs = stmt.executeQuery(selectSql);
 
-           System.out.println(" ID | NAME | AGE");
+           System.out.println("ID | NAME | AGE");
            while(rs.next()){
                System.out.println(rs.getInt("id")+" | " + rs.getString("name") + " | " + rs.getInt("age"));
            }
